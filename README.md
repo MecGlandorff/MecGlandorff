@@ -4,7 +4,7 @@ It contains projects I buil(d/t) in my spare time.
 
 ## Projects
 
-- **[Pollock](https://github.com/MecGlandorff/pollock)** — A Zig chess engine co-created with [Pieterteb](https://github.com/pieterteb). With an NNUE trained for about 8 hours on an RTX 4060 Laptop GPU using precomputed Lc0 BT4 evaluations, Pollock achieves **~3490 local blitz Elo** across 144 Fastchess games against CCRL-rated engines **for now**. Still in its infancy (we started on 15 November 2026). 
+- **[Pollock](https://github.com/MecGlandorff/pollock)** — A Zig chess engine co-created with [Pieterteb](https://github.com/pieterteb). With an NNUE trained for about 8 hours on an RTX 4060 Laptop GPU using precomputed Lc0 BT4 evaluations, Pollock achieves **~3490 local blitz Elo (not an official CCRL rating!)** across 144 Fastchess games against CCRL-rated engines **for now**. Still in its infancy (we started on 15 November 2026). 
 
 - **[McChess](https://github.com/MecGlandorff/McChess)** — A small neural chess engine trained from scratch on human games, without engine supervision. Its neural network guides a limited MCTS search instead of Stockfish’s alpha-beta approach. Trained on a local **RTX 4060** GPU, with a **rough local Stockfish-UCI handicap estimate (not FIDE or CCRL rating!!) of approx. 2552 ELO** across 200 games.
 
